@@ -9,3 +9,5 @@ set completion-ignore-case on
 TAB: menu-complete
 ```
 [参考サイト](https://qiita.com/fantm21/items/7e9b23ddd8a958a93679)
+## カラースキーム
+[Japanesque](https://yuis-webmemo.org/iterm-color/) をインポート
