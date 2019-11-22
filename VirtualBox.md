@@ -9,3 +9,15 @@ The virtual machine 'PostgreSQL_learning' has terminated unexpectedly during sta
 インターフェース: IMachine {5047460a-265d-4538-b23e-ddba5fb84976}
 ```
 [ダウンロードページ](https://www.virtualbox.org/wiki/Downloads)より.dmgファイルをDLし、アンインストール&再インストール。
+
+# 設定
+## /etc/inputrc
+```bash
+set bell-style none
+set completion-ignore-case on
+```
+
+## psql
+```sql
+\set COMP_KEYWORD_CASE upper
+```
