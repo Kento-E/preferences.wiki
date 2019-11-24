@@ -17,7 +17,7 @@ set bell-style none
 set completion-ignore-case on
 ```
 
-## psql
+## ~/.psqlrc
 ```sql
 \set COMP_KEYWORD_CASE upper
 ```
