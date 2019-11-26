@@ -19,6 +19,5 @@ set completion-ignore-case on
 
 ## ~/.psqlrc
 ```sql
-\x auto
 \set COMP_KEYWORD_CASE upper
 ```
