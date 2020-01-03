@@ -21,3 +21,20 @@ set completion-ignore-case on
 ```sql
 \set COMP_KEYWORD_CASE upper
 ```
+
+# エラー解消
+## psql の機能の中で、動作しないものがあるかもしれません。
+`psql` のクライアント側のバージョンが、サーバ側より古いために起こる警告。
+クライアント側をアップデートすると解決する。
+1. `psql` コマンドのパスを確認
+```bash
+which psql
+```
+2.コマンドのパスを更新
+```bash
+rm /usr/bin/psql
+ln -s /usr/psql-10/bin/psql /usr/bin/psql
+```
+
+### 参考サイト
+[【2019年7月】CentOS6に最新版postgresqlをインストールする【備忘録】](https://gametech.vatchlog.com/2019/07/04/centos6-postgresql-install/#toc6)
