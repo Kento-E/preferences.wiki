@@ -17,6 +17,8 @@ sudo mkdir /usr/local/sbin
 sudo chown -R $(whoami):wheel /usr/local/sbin
 brew install composer
 composer install
+# Composerのバージョンアップ
+composer self-update
 ```
 
 ## [Node Update](https://qiita.com/uto-usui/items/b6ef83cb800473dc76b2)
