@@ -19,3 +19,15 @@ sudo chown -R $(whoami):wheel /usr/local/sbin
 brew install composer
 composer install
 ```
+
+## Node Update
+
+```bash
+brew upgrade nodebrew
+# インストール可能なバージョン一覧を表示
+nodebrew ls-remote
+nodebrew install-binary {インストールしたいバージョン}
+# インストールしたバージョン一覧を表示
+nodebrew list
+nodebrew use {切り替えたいバージョン}
+```
