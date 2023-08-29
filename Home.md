@@ -23,11 +23,16 @@ composer install
 ## Node Update
 
 ```bash
+# nodebrewをアップグレード
 brew upgrade nodebrew
 # インストール可能なバージョン一覧を表示
 nodebrew ls-remote
+# 特定のバージョンをインストール
 nodebrew install-binary {インストールしたいバージョン}
 # インストールしたバージョン一覧を表示
 nodebrew list
+# 指定バージョンに切り替え
 nodebrew use {切り替えたいバージョン}
+# 不要になったバージョンをアンインストール
+nodebrew uninstall {削除したいバージョン}
 ```
