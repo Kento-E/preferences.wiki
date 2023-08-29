@@ -35,4 +35,6 @@ nodebrew list
 nodebrew use {切り替えたいバージョン}
 # 不要になったバージョンをアンインストール
 nodebrew uninstall {削除したいバージョン}
+# npmのアップデート
+npm install -g npm
 ```
