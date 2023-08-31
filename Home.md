@@ -38,7 +38,17 @@ nodebrew use {切り替えたいバージョン}
 nodebrew uninstall {削除したいバージョン}
 # npmのアップデート
 npm install -g npm
+```
+
+### React環境構築
+
+```bash
 # yarnのアップデート
 npm uninstall -g yarn
 npm install -g yarn
+yarn global add create-react-app
+# プロジェクト作成環境に移動
+cd ~/workspace
+# helloworldアプリを作成
+yarn create react-app helloworld
 ```
