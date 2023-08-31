@@ -38,4 +38,7 @@ nodebrew use {切り替えたいバージョン}
 nodebrew uninstall {削除したいバージョン}
 # npmのアップデート
 npm install -g npm
+# yarnのアップデート
+npm uninstall -g yarn
+npm install -g yarn
 ```
