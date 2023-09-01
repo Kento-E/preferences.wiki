@@ -11,7 +11,7 @@ ssh-add ~/.ssh/id_rsa
 
 ```bash
 brew update
-brew insstall php
+brew install php
 brew link php
 sudo mkdir /usr/local/sbin
 sudo chown -R $(whoami):wheel /usr/local/sbin
